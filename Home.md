@@ -1,3 +1,3 @@
 Welcome to the HangingMobile wiki!
 
-paper: ./doc/Hanging_Mobile.pdf
+paper: [pdf](https://github.com/cynnjjs/HangingMobile/blob/master/doc/Hanging_Mobile.pdf)
